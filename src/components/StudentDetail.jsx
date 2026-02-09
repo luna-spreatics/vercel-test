@@ -5,7 +5,7 @@ function StudentDetail() {
 
 	const [searchParams, setSearchParams] = useSearchParams();
 	const keyWord = searchParams.get('name');
-
+	console.log(setSearchParams);
 	const navigate = useNavigate();
 
 	return (
